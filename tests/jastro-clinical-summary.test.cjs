@@ -19,13 +19,13 @@ vm.runInContext(html.match(/<script>\s*([\s\S]*?)<\/script>/)[1],box);
 const ref={label:'JASTRO 2024 p.100',url:'https://www.jastro.or.jp/medicalpersonnel/guideline/radiotherapy_treatment_planning/2024/#page=100'};
 const run=s=>vm.runInContext(s,box);
 const source=(id,p)=>{box.window.RT_JASTRO={[id]:p};};
-test('JASTRO sourced settings render after the tabs for each of the 16 existing disease IDs',()=>{
+test('JASTRO sourced settings render in the disease reference for each of the 16 existing disease IDs',()=>{
  assert.equal(x.length,16);
  box.window.RT_JASTRO=Object.fromEntries(x.map(c=>[c.id,[{setting:'setting '+c.id,indication:'exact indication',dose:'exact dose',gtv:'exact GTV',ctv:'exact CTV',ptv:'exact PTV',oar:'exact OAR',notes:'do not extrapolate',sources:[ref]}]]));
  for(const c of x){
   run(`current=${JSON.stringify(c.id)};tab='pathways';renderContent();`);
   const out=els.get('content').innerHTML;
-  assert.match(out,/<\/nav><details class="jastro-clinical"><summary>診療要点｜JASTRO 2024/);
+  assert.match(out,/<details class="disease-reference" open>[\s\S]*<details class="jastro-clinical"><summary>診療要点｜JASTRO 2024/);
   assert.match(out,new RegExp('setting '+c.id));
   assert.equal((out.match(/<article class="jastro-plan">/g)||[]).length,1);
   assert.match(out,/<dt>線量・分割<\/dt><dd>exact dose/);
