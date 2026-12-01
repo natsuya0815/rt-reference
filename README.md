@@ -130,3 +130,7 @@ v0.1からの `localStorage` キーを維持しています。既存のお気に
 
 ## 有害事象 Grade（2026-12-01）
 全16癌種の癌種ページから「有害事象・Grade」。CTCAE v6.0（NCI 2025）に基づく成人向け独自日本語要約39項目、各Grade 1–5（規定なしは—）、原典ページ、急性期・晩期・併用療法関連の参照区分。旧版の既存データは変更しない。JCOG v6/v5へのリンクあり。検証: node tests/ctcae-reference.test.js 。専門医の確認・ブラウザ実機確認は未完了。
+
+
+## 前立腺癌リスク分類・ADT参照（2026-12-01）
+ホームまたは前立腺癌から prostate-risk.html を開く。日本2023付録3に基づく分類、根治EBRT時のADT期間目安、STAMPEDE/EAU治療強化条件、局所60 Gy/20 fr・院内骨盤SIBへのリンク。NCCN v1.2027比較は公式原本未照合の暫定参考のみ。入力保存なし。テスト: node tests/prostate-risk.test.js 。
