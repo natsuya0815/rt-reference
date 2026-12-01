@@ -1,5 +1,5 @@
-const CACHE_NAME='rt-reference-beta-v06-mscc-20261201';
-const ASSETS=['./','./index.html','./reference-ui.css','./data.js?v=0.5.4','./evidence.js?v=0.5.4','./rt-clinical-content.js?v=0.5.4','./rt-jastro-content.js?v=1','./breast-field-planner.html','./breast-field-decision.js','./breast-field-logic.js','./clinical-calculators.html','./clinical-calculators.js','./dose-calculator.html','./dose-calculator.js','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./icon.svg'];
+const CACHE_NAME='rt-reference-beta-v06-prostate-risk-20261201';
+const ASSETS=['./','./index.html','./reference-ui.css','./data.js?v=0.5.4','./evidence.js?v=0.5.4','./rt-clinical-content.js?v=0.5.4','./rt-jastro-content.js?v=1','./prostate-risk.html','./prostate-risk.js','./breast-field-planner.html','./breast-field-decision.js','./breast-field-logic.js','./clinical-calculators.html','./clinical-calculators.js','./dose-calculator.html','./dose-calculator.js','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./icon.svg'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()));
 });
