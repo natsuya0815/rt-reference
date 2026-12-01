@@ -112,6 +112,7 @@ body{font-size:1.125rem;line-height:1.7;-webkit-text-size-adjust:100%;text-size-
 @media print{.page-title{font-size:21pt}.jastro-clinical,.jastro-plan{break-inside:avoid}}
 </style>
 <link rel="stylesheet" href="reference-ui.css">
+<style>.ctcae-panel h3{font-size:17px;margin:20px 0 8px}.ctcae-item{border-bottom:1px solid var(--stroke,#cbd5e1);padding:4px 0}.ctcae-item summary{min-height:44px;padding:10px 0;font-size:16px;cursor:pointer}.ctcae-item summary .muted{font-size:13px}.ctcae-item dl{margin:4px 0 12px}.ctcae-row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:10px;padding:9px 0;border-top:1px solid var(--stroke,#cbd5e1);font-size:16px;line-height:1.6}.ctcae-row dt{font-weight:700}.ctcae-row dd{margin:0;overflow-wrap:anywhere}.ctcae-item a{font-size:14px;display:inline-block;padding:8px 0}</style>
 </head>
 <body>
 <div id="shade" class="mobile-shade"></div>
@@ -122,6 +123,7 @@ body{font-size:1.125rem;line-height:1.7;-webkit-text-size-adjust:100%;text-size-
 <script src="evidence.js?v=0.5.4"></script>
 <script src="rt-clinical-content.js?v=0.5.4"></script>
 <script src="rt-jastro-content.js?v=1"></script>
+<script src="ctcae-reference.js?v=6"></script>
 <script>
 'use strict';
 const SEED = window.RT_SEED;
@@ -152,6 +154,12 @@ function changeTab(t){selectedRegimen=null;tab=t;renderContent();window.scrollTo
 function toggleFav(){let i=store.favorites.indexOf(current);if(i>=0)store.favorites.splice(i,1);else store.favorites.push(current);persist();render()}
 function renderSidebar(){const g=Object.groupBy?Object.groupBy(cancers(),x=>x.group):cancers().reduce((a,x)=>((a[x.group]??=[]).push(x),a),{});const order=['胸部','泌尿器','乳腺','中枢神経','消化器','頭頸部','婦人科','血液','転移・緩和','その他'];let html='<button class="side-item" data-nav="_home">ホーム</button><button class="side-item" data-nav="_oarall">横断OAR制約</button><button class="side-item" data-nav="_library">癌種・文献一覧</button><button class="side-item" data-nav="_manage">管理</button>' ;let favs=cancers().filter(x=>store.favorites.includes(x.id));if(favs.length){html+='<div class="section-label">お気に入り</div>';html+=favs.map(x=>`<button class="side-item ${x.id===current?'active':''}" data-nav="${escapeH(x.id)}"><span>☆　${escapeH(x.name)}</span></button>`).join('')};for(const group of order){if(!g[group]?.length)continue;html+=`<div class="section-label">${escapeH(group)}</div>`;html+=g[group].map(x=>`<button class="side-item ${x.id===current?'active':''}" data-nav="${escapeH(x.id)}"><span>${escapeH(x.name)}</span></button>`).join('')}document.getElementById('sidenav').innerHTML=html}
 function render(){renderSidebar();renderContent()}
+function renderCtcae(x){
+ const a=window.RT_CTCAE,g=a?.groups[x.id];if(!g)return '';
+ const groups=[['early','急性期・治療中に確認'],['late','晩期・遅発性も確認'],['common','共通・併用療法関連（該当時）']];
+ const term=(id)=>{const t=a.terms[id];return '<details class="ctcae-item"><summary><strong>'+en(t[0])+'</strong><span class="muted">　'+en(t[1])+'</span></summary><dl>'+t[3].map((v,i)=>'<div class="ctcae-row"><dt>Grade '+(i+1)+'</dt><dd>'+en(v===null?'—（規定なし）':v)+'</dd></div>').join('')+'</dl><a href="'+a.source+'#page='+t[2]+'" target="_blank" rel="noopener noreferrer">NCI原典 p.'+t[2]+'</a></details>'};
+ return '<section class="panel ctcae-panel"><h2>有害事象グレード</h2><p class="muted">CTCAE v6.0（成人向け要約）・2026-12-01確認。発症時期は参照の目安でありGradeとは独立。複数条件のいずれかを満たす場合は該当するGradeを評価し、原典で最終確認。</p>'+groups.map(([k,label])=>'<h3>'+label+'</h3>'+g[k].map(term).join('')).join('')+'<p>'+en(g.note)+'</p><details><summary>原典・評価方法・旧版との違い</summary><p>手段的ADL：買い物・調理・金銭管理など。セルフケアADL：食事・入浴・着替え・排泄など。ULN＝基準上限、LLN＝基準下限。規定なしはGrade 0ではない。既存研究のv5.0をv6.0で上書きしない。好中球数、血小板数、下痢、脳浮腫などは版の違いに注意。成人向け日本語要約はNCI英語原典に基づく独自整理で、JCOG訳の転載ではない。小児基準、定義・検索上の注意は原典参照。発症の原因と重症度は別評価。</p><p><a href="'+a.source+'" target="_blank" rel="noopener noreferrer">NCI CTCAE v6.0 Quick Reference（2025）</a> ／ <a href="https://jcog.jp/doctor/tool/ctcaev6/" target="_blank" rel="noopener noreferrer">JCOG v6.0 日本語版（2026-03-01）</a> ／ <a href="https://jcog.jp/doctor/tool/ctcaev5/" target="_blank" rel="noopener noreferrer">旧版 v5.0</a></p></details></section>';
+}
 function renderContent(){
  const area=document.getElementById('content');
  if(current==='_home'){area.innerHTML=renderHome();return}
@@ -166,11 +174,11 @@ function renderContent(){
  <div class="head"><h1 class="page-title">${en(x.name)}</h1><div class="head-actions">${button(fav?'★ お気に入り':'☆ お気に入り','favorite')}${button('＋ 検討メモ','addMemo')}</div></div>`;
  if(browse&&selectedRegimen){area.innerHTML=inner+renderRegimenDetail(x);return}
  inner+=`<p class="description">${en(x.summary)}</p>${x.id==='breast'?'<a class="btn" href="breast-field-planner.html">乳癌術後の照射範囲を決める</a>':''}`;
- if(browse)inner+=renderRegimenList(x);
+ if(browse)inner+=`<button class="btn" data-tab="toxicity">有害事象・Grade</button>`+renderRegimenList(x);
  else inner+='<button class="btn back-to-regimens" data-tab="select">← レジメン選択</button>';
  inner+=`<details class="disease-reference" ${browse?'':'open'}><summary>癌種全体の情報・文献・メモ</summary>
  <nav class="reference-links" aria-label="癌種全体の情報">${TABS.map(([key,label])=>`<button class="btn" aria-pressed="${tab===key}" data-tab="${key}">${label}</button>`).join('')}</nav>${browse||tab==='pathways'?renderRtJastro(x):''}</details>`;
- if(tab==='pathways')inner+=viewPathways(x);if(tab==='overview')inner+=viewOverview(x);if(tab==='regimens')inner+=viewRegimens(x);if(tab==='oar')inner+=viewOAR(x);if(tab==='systemic')inner+=viewFromPaths(x,'systemic','病期別の併用薬物療法');if(tab==='toxicity')inner+=viewFromPaths(x,'adverse','病期別の有害事象・対処');if(tab==='outcomes')inner+=viewFromPaths(x,'outcome','原典付きの予後・治療成績')+viewOutcomes(x);if(tab==='refs')inner+=viewRefs(x);if(tab==='notes')inner+=viewNotes(x);if(tab==='differences')inner+=viewDifferences(x);if(tab==='knowledge')inner+=viewKnowledge(x);inner+=viewClinicalNotes(x.id,(tab==='notes'||tab==='overview')?'all':tab);
+ if(tab==='pathways')inner+=viewPathways(x);if(tab==='overview')inner+=viewOverview(x);if(tab==='regimens')inner+=viewRegimens(x);if(tab==='oar')inner+=viewOAR(x);if(tab==='systemic')inner+=viewFromPaths(x,'systemic','病期別の併用薬物療法');if(tab==='toxicity')inner+=renderCtcae(x)+viewFromPaths(x,'adverse','病期別の有害事象・対処');if(tab==='outcomes')inner+=viewFromPaths(x,'outcome','原典付きの予後・治療成績')+viewOutcomes(x);if(tab==='refs')inner+=viewRefs(x);if(tab==='notes')inner+=viewNotes(x);if(tab==='differences')inner+=viewDifferences(x);if(tab==='knowledge')inner+=viewKnowledge(x);inner+=viewClinicalNotes(x.id,(tab==='notes'||tab==='overview')?'all':tab);
  area.innerHTML=inner;
 }
 
