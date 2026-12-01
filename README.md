@@ -126,3 +126,7 @@ v0.1からの `localStorage` キーを維持しています。既存のお気に
 - Bowel cavity（腸管の潜在的存在空間）と個別小腸ループの違いを解説。RCRはPTV頭側＋2cm、eviQは＋1cm。異なる輪郭法のDVH値を混用しない。
 - 従来の28回参考OAR制約、レジメン・過去の記事、乳癌プランナー、localStorageキーとJSONバックアップ方式は保持。
 - 本アプリは医師向け参照情報で、個別患者の適応・輪郭・DVH採否は施設QAと原著を確認すること。
+
+
+## 前立腺癌リスク分類・ADT参照（2026-12-01）
+ホームまたは前立腺癌から prostate-risk.html を開く。日本2023付録3に基づく分類、根治EBRT時のADT期間目安、STAMPEDE/EAU治療強化条件、局所60 Gy/20 fr・院内骨盤SIBへのリンク。NCCN v1.2027比較は公式原本未照合の暫定参考のみ。入力保存なし。テスト: node tests/prostate-risk.test.js 。
