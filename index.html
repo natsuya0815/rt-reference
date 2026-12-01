@@ -165,7 +165,7 @@ function renderContent(){
  let inner=`<div class="breadcrumbs"><button data-nav="${tab==='knowledge'?'_knowledge':'_home'}">${tab==='knowledge'?'← 独自知見・院内方針':'ホーム'}</button><span aria-hidden="true"> / </span><span>${en(x.group)}</span></div>
  <div class="head"><h1 class="page-title">${en(x.name)}</h1><div class="head-actions">${button(fav?'★ お気に入り':'☆ お気に入り','favorite')}${button('＋ 検討メモ','addMemo')}</div></div>`;
  if(browse&&selectedRegimen){area.innerHTML=inner+renderRegimenDetail(x);return}
- inner+=`<p class="description">${en(x.summary)}</p>${x.id==='breast'?'<a class="btn" href="breast-field-planner.html">乳癌術後の照射範囲を決める</a>':''}`;
+ inner+=`<p class="description">${en(x.summary)}</p>${x.id==='breast'?'<a class="btn" href="breast-field-planner.html">乳癌術後の照射範囲を決める</a>':x.id==='prostate'?'<a class="btn" href="prostate-risk.html">前立腺癌 リスク分類・ADT</a>':''}`;
  if(browse)inner+=renderRegimenList(x);
  else inner+='<button class="btn back-to-regimens" data-tab="select">← レジメン選択</button>';
  inner+=`<details class="disease-reference" ${browse?'':'open'}><summary>癌種全体の情報・文献・メモ</summary>
@@ -375,7 +375,8 @@ document.addEventListener('change',e=>{if(e.target.id==='filterRegime'){oarRegim
 document.addEventListener('input',e=>{if(e.target.id==='pathQuery'){pathQuery=e.target.value;let pos=e.target.selectionStart;renderContent();let el=document.getElementById('pathQuery');el?.focus();el?.setSelectionRange(pos,pos)}if(e.target.id==='globalOarQuery'){globalOarQuery=e.target.value;let pos=e.target.selectionStart;renderContent();let el=document.getElementById('globalOarQuery');el?.focus();el?.setSelectionRange(pos,pos)}});
 document.getElementById('menuToggle').onclick=()=>{document.getElementById('sidebar').classList.add('open');document.getElementById('shade').classList.add('open')};document.getElementById('shade').onclick=closeSidebar;document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});document.getElementById('search').addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(updateSearch,110)});document.getElementById('search').addEventListener('keydown',e=>{if(e.key==='Enter'){let b=document.querySelector('#searchResults [data-search-go]');if(b){e.preventDefault();if(b.dataset.searchNote)openClinicalNote(b.dataset.searchNote);else navigate(b.dataset.searchGo,b.dataset.searchTab)}}if(e.key==='Escape')document.getElementById('searchResults').classList.remove('show')});document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeSidebar()}});
 document.getElementById('themeToggle').onclick=()=>{store.theme=store.theme==='dark'?'light':'dark';document.body.classList.toggle('dark',store.theme==='dark');persist()};
-window.addEventListener('hashchange',()=>{let m=location.hash.match(/^#article\/([a-z0-9_-]+)$/);if(m&&clinicalById[m[1]]&&articleId!==m[1])openClinicalNote(m[1],true);else if(location.hash==='#usage'){closeModal();navigate('_usage')}else if(location.hash==='#breast')navigate('breast');else if(!m&&current==='_article')backFromArticle();});
+ function openProstateRiskRoute(){const match=location.hash.match(/^#prostate(?:-(local|pelvis))?$/);if(!match)return false;const target=match[1];navigate('prostate');if(target){const x=getCancer('prostate');const found=regimenRecords(x).find(({record,kind})=>kind==='regimen'&&(target==='local'?isRt60Regimen(x,record):isRtSibRegimen(x,record)));if(found){selectedRegimen=found.key;regimenSection='plan';render();}}return true;}
+window.addEventListener('hashchange',()=>{if(openProstateRiskRoute())return;let m=location.hash.match(/^#article\/([a-z0-9_-]+)$/);if(m&&clinicalById[m[1]]&&articleId!==m[1])openClinicalNote(m[1],true);else if(location.hash==='#usage'){closeModal();navigate('_usage')}else if(location.hash==='#breast')navigate('breast');else if(!m&&current==='_article')backFromArticle();});
 /* v0.4 structured evidence pathways, regional differences, longitudinal reviews */
 const EVIDENCE=window.RT_EVIDENCE || {pathways:[],oar:[],differences:[]};
 let pathStage='all',pathPurpose='all',pathQuery='',globalOarCancer='all',globalOarFx='all',globalOarIntent='all',globalOarOrgan='all',globalOarQuery='';
@@ -431,7 +432,7 @@ function renderHome(){
  ${favorites.length?`<section class="cancer-group favorites"><h3>お気に入り</h3>${navigationRows(favorites.map(x=>[x.name,x.id]))}</section>`:''}
  <div class="cancer-groups">${groups.map(group=>`<section class="cancer-group"><h3>${en(group)}</h3>${navigationRows(cancers().filter(x=>x.group===group).map(x=>[x.name,x.id]))}</section>`).join('')}</div></section>
  <section aria-labelledby="tools-heading" class="home-tools"><h2 id="tools-heading">臨床ツール</h2>
- ${navigationRows([['乳癌術後の照射範囲','./breast-field-planner.html','術式・病理に基づく照射部位の検討'],['線量・BED・EQD2','./dose-calculator.html','分割法の比較・合算'],['臨床計算','./clinical-calculators.html','体表面積・腎機能など'],['横断OAR制約','_oarall','癌種・分割・臓器で検索'],['癌種・文献一覧','_library']])}</section></div>`;
+ ${navigationRows([['前立腺癌 リスク分類・ADT','./prostate-risk.html','診断時リスク分類と根治外照射の参考'],['乳癌術後の照射範囲','./breast-field-planner.html','術式・病理に基づく照射部位の検討'],['線量・BED・EQD2','./dose-calculator.html','分割法の比較・合算'],['臨床計算','./clinical-calculators.html','体表面積・腎機能など'],['横断OAR制約','_oarall','癌種・分割・臓器で検索'],['癌種・文献一覧','_library']])}</section></div>`;
 }
 
 function renderManagement(){
@@ -548,6 +549,7 @@ function focusRegimen(id){
 }
 
 document.body.classList.toggle('dark',store.theme==='dark');render();
+openProstateRiskRoute();
 let direct=location.hash.match(/^#article\/([a-z0-9_-]+)$/);if(direct&&clinicalById[direct[1]]){openClinicalNote(direct[1],true);articleBack={id:clinicalById[direct[1]].cancer==='general'?'_clinical':clinicalById[direct[1]].cancer,tab:clinicalById[direct[1]].section};}
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
 </script>
