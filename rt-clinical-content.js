@@ -981,6 +981,25 @@ window.RT_CLINICAL = {
           "title": "用語",
           "text": "GTV＝肉眼的腫瘍体積、CTV＝臨床標的体積、PTV＝計画標的体積、SBRT＝体幹部定位放射線治療、IGRT＝画像誘導放射線治療。",
           "refs": []
+        },
+        {
+          "title": "転移性脊髄圧迫（MSCC）",
+          "text": "神経症状は緊急対応。全脊椎MRIとデキサメタゾン、脊椎外科評価を並行し、手術困難時は可及的速やかに照射。骨性圧迫・不安定性では除圧固定を優先検討。詳しい臨床解説に薬物療法・HBO・グリセオールを収載。",
+          "refs": [
+            {
+              "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+              "url": "https://doi.org/10.1093/jrr/rrag106"
+            },
+            {
+              "label": "ASTRO 2024：症候性骨転移緩和照射",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+            },
+            {
+              "label": "NICE NG234（2023）",
+              "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+            }
+          ],
+          "items": []
         }
       ]
     },
@@ -1058,6 +1077,362 @@ window.RT_CLINICAL = {
                 "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
               }
             ]
+          }
+        ]
+      },
+      {
+        "match": {
+          "label": "転移性脊髄・馬尾圧迫（MSCC）・手術非適応",
+          "dose": "8 Gy / 1 fr"
+        },
+        "summary": "JASTRO 2026では予測余命6か月以下の非手術例に単回照射を強く推奨。",
+        "sections": [
+          {
+            "title": "適用条件・緊急対応",
+            "text": "未照射のMSCCで手術非適応・実施困難の場合。手術の可能性を緊急評価し、照射決定後24時間以内を目標に開始する。骨片後方突出・不安定性は照射だけで速やかに解除できない。",
+            "refs": [
+              {
+                "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+                "url": "https://doi.org/10.1093/jrr/rrag106"
+              },
+              {
+                "label": "ASTRO 2024：症候性骨転移緩和照射",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+              },
+              {
+                "label": "NICE NG234（2023）",
+                "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+              }
+            ],
+            "items": []
+          },
+          {
+            "title": "適用条件・併用薬",
+            "text": "神経症状があればデキサメタゾン16 mg/日（NICE 2023）を直ちに開始し、照射開始後に漸減。PPI・血糖管理。HBOは効果未確立、グリセオールは標準治療ではない。",
+            "refs": [
+              {
+                "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+                "url": "https://doi.org/10.1093/jrr/rrag106"
+              },
+              {
+                "label": "ASTRO 2024：症候性骨転移緩和照射",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+              },
+              {
+                "label": "NICE NG234（2023）",
+                "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+              }
+            ],
+            "items": []
+          },
+          {
+            "title": "標的・計画",
+            "text": "MRI・CTで責任病変、硬膜外進展、椎体後方突出を把握し、治療体位と脊椎安定性を確認する。既照射例はこの初回照射処方をそのまま使用せず累積脊髄線量を評価。",
+            "refs": [
+              {
+                "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+                "url": "https://doi.org/10.1093/jrr/rrag106"
+              },
+              {
+                "label": "ASTRO 2024：症候性骨転移緩和照射",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+              },
+              {
+                "label": "NICE NG234（2023）",
+                "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+              }
+            ],
+            "items": []
+          },
+          {
+            "title": "試験成績・線量選択",
+            "text": "JASTRO 2026は余命6か月以下で単回照射を強く推奨し、6か月超では単回・多分割とも選択可能。麻痺の程度のみで分割を選ばない。SCORE-2の1か月運動機能改善・維持率は20 Gy/5fr 87.2%、30 Gy/10fr 89.6%（p=0.73）。歩行回復率ではない。",
+            "refs": [
+              {
+                "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+                "url": "https://doi.org/10.1093/jrr/rrag106"
+              },
+              {
+                "label": "ASTRO 2024：症候性骨転移緩和照射",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+              },
+              {
+                "label": "NICE NG234（2023）",
+                "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+              },
+              {
+                "label": "SCORE-2（2016）",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/26729431/"
+              }
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "match": {
+          "label": "転移性脊髄・馬尾圧迫（MSCC）・手術非適応",
+          "dose": "16 Gy / 2 fr"
+        },
+        "summary": "ASTRO 2024で提示された非手術例の通常照射の選択肢。",
+        "sections": [
+          {
+            "title": "適用条件・緊急対応",
+            "text": "未照射のMSCCで手術非適応・実施困難の場合。手術の可能性を緊急評価し、照射決定後24時間以内を目標に開始する。骨片後方突出・不安定性は照射だけで速やかに解除できない。",
+            "refs": [
+              {
+                "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+                "url": "https://doi.org/10.1093/jrr/rrag106"
+              },
+              {
+                "label": "ASTRO 2024：症候性骨転移緩和照射",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+              },
+              {
+                "label": "NICE NG234（2023）",
+                "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+              }
+            ],
+            "items": []
+          },
+          {
+            "title": "適用条件・併用薬",
+            "text": "神経症状があればデキサメタゾン16 mg/日（NICE 2023）を直ちに開始し、照射開始後に漸減。PPI・血糖管理。HBOは効果未確立、グリセオールは標準治療ではない。",
+            "refs": [
+              {
+                "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+                "url": "https://doi.org/10.1093/jrr/rrag106"
+              },
+              {
+                "label": "ASTRO 2024：症候性骨転移緩和照射",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+              },
+              {
+                "label": "NICE NG234（2023）",
+                "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+              }
+            ],
+            "items": []
+          },
+          {
+            "title": "標的・計画",
+            "text": "MRI・CTで責任病変、硬膜外進展、椎体後方突出を把握し、治療体位と脊椎安定性を確認する。既照射例はこの初回照射処方をそのまま使用せず累積脊髄線量を評価。",
+            "refs": [
+              {
+                "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+                "url": "https://doi.org/10.1093/jrr/rrag106"
+              },
+              {
+                "label": "ASTRO 2024：症候性骨転移緩和照射",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+              },
+              {
+                "label": "NICE NG234（2023）",
+                "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+              }
+            ],
+            "items": []
+          },
+          {
+            "title": "試験成績・線量選択",
+            "text": "JASTRO 2026は余命6か月以下で単回照射を強く推奨し、6か月超では単回・多分割とも選択可能。麻痺の程度のみで分割を選ばない。SCORE-2の1か月運動機能改善・維持率は20 Gy/5fr 87.2%、30 Gy/10fr 89.6%（p=0.73）。歩行回復率ではない。",
+            "refs": [
+              {
+                "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+                "url": "https://doi.org/10.1093/jrr/rrag106"
+              },
+              {
+                "label": "ASTRO 2024：症候性骨転移緩和照射",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+              },
+              {
+                "label": "NICE NG234（2023）",
+                "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+              },
+              {
+                "label": "SCORE-2（2016）",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/26729431/"
+              }
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "match": {
+          "label": "転移性脊髄・馬尾圧迫（MSCC）・手術非適応",
+          "dose": "20 Gy / 5 fr"
+        },
+        "summary": "多分割を選ぶ場合の短期コース。",
+        "sections": [
+          {
+            "title": "適用条件・緊急対応",
+            "text": "未照射のMSCCで手術非適応・実施困難の場合。手術の可能性を緊急評価し、照射決定後24時間以内を目標に開始する。骨片後方突出・不安定性は照射だけで速やかに解除できない。",
+            "refs": [
+              {
+                "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+                "url": "https://doi.org/10.1093/jrr/rrag106"
+              },
+              {
+                "label": "ASTRO 2024：症候性骨転移緩和照射",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+              },
+              {
+                "label": "NICE NG234（2023）",
+                "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+              }
+            ],
+            "items": []
+          },
+          {
+            "title": "適用条件・併用薬",
+            "text": "神経症状があればデキサメタゾン16 mg/日（NICE 2023）を直ちに開始し、照射開始後に漸減。PPI・血糖管理。HBOは効果未確立、グリセオールは標準治療ではない。",
+            "refs": [
+              {
+                "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+                "url": "https://doi.org/10.1093/jrr/rrag106"
+              },
+              {
+                "label": "ASTRO 2024：症候性骨転移緩和照射",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+              },
+              {
+                "label": "NICE NG234（2023）",
+                "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+              }
+            ],
+            "items": []
+          },
+          {
+            "title": "標的・計画",
+            "text": "MRI・CTで責任病変、硬膜外進展、椎体後方突出を把握し、治療体位と脊椎安定性を確認する。既照射例はこの初回照射処方をそのまま使用せず累積脊髄線量を評価。",
+            "refs": [
+              {
+                "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+                "url": "https://doi.org/10.1093/jrr/rrag106"
+              },
+              {
+                "label": "ASTRO 2024：症候性骨転移緩和照射",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+              },
+              {
+                "label": "NICE NG234（2023）",
+                "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+              }
+            ],
+            "items": []
+          },
+          {
+            "title": "試験成績・線量選択",
+            "text": "JASTRO 2026は余命6か月以下で単回照射を強く推奨し、6か月超では単回・多分割とも選択可能。麻痺の程度のみで分割を選ばない。SCORE-2の1か月運動機能改善・維持率は20 Gy/5fr 87.2%、30 Gy/10fr 89.6%（p=0.73）。歩行回復率ではない。",
+            "refs": [
+              {
+                "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+                "url": "https://doi.org/10.1093/jrr/rrag106"
+              },
+              {
+                "label": "ASTRO 2024：症候性骨転移緩和照射",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+              },
+              {
+                "label": "NICE NG234（2023）",
+                "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+              },
+              {
+                "label": "SCORE-2（2016）",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/26729431/"
+              }
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "match": {
+          "label": "転移性脊髄・馬尾圧迫（MSCC）・手術非適応",
+          "dose": "30 Gy / 10 fr"
+        },
+        "summary": "長期局所制御を重視する場合の多分割の選択肢。",
+        "sections": [
+          {
+            "title": "適用条件・緊急対応",
+            "text": "未照射のMSCCで手術非適応・実施困難の場合。手術の可能性を緊急評価し、照射決定後24時間以内を目標に開始する。骨片後方突出・不安定性は照射だけで速やかに解除できない。",
+            "refs": [
+              {
+                "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+                "url": "https://doi.org/10.1093/jrr/rrag106"
+              },
+              {
+                "label": "ASTRO 2024：症候性骨転移緩和照射",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+              },
+              {
+                "label": "NICE NG234（2023）",
+                "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+              }
+            ],
+            "items": []
+          },
+          {
+            "title": "適用条件・併用薬",
+            "text": "神経症状があればデキサメタゾン16 mg/日（NICE 2023）を直ちに開始し、照射開始後に漸減。PPI・血糖管理。HBOは効果未確立、グリセオールは標準治療ではない。",
+            "refs": [
+              {
+                "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+                "url": "https://doi.org/10.1093/jrr/rrag106"
+              },
+              {
+                "label": "ASTRO 2024：症候性骨転移緩和照射",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+              },
+              {
+                "label": "NICE NG234（2023）",
+                "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+              }
+            ],
+            "items": []
+          },
+          {
+            "title": "標的・計画",
+            "text": "MRI・CTで責任病変、硬膜外進展、椎体後方突出を把握し、治療体位と脊椎安定性を確認する。既照射例はこの初回照射処方をそのまま使用せず累積脊髄線量を評価。",
+            "refs": [
+              {
+                "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+                "url": "https://doi.org/10.1093/jrr/rrag106"
+              },
+              {
+                "label": "ASTRO 2024：症候性骨転移緩和照射",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+              },
+              {
+                "label": "NICE NG234（2023）",
+                "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+              }
+            ],
+            "items": []
+          },
+          {
+            "title": "試験成績・線量選択",
+            "text": "JASTRO 2026は余命6か月以下で単回照射を強く推奨し、6か月超では単回・多分割とも選択可能。麻痺の程度のみで分割を選ばない。SCORE-2の1か月運動機能改善・維持率は20 Gy/5fr 87.2%、30 Gy/10fr 89.6%（p=0.73）。歩行回復率ではない。",
+            "refs": [
+              {
+                "label": "JASTRO 緩和的放射線治療ガイドライン2026 CQ3・CQ4",
+                "url": "https://doi.org/10.1093/jrr/rrag106"
+              },
+              {
+                "label": "ASTRO 2024：症候性骨転移緩和照射",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/38788923/"
+              },
+              {
+                "label": "NICE NG234（2023）",
+                "url": "https://www.nice.org.uk/guidance/ng234/chapter/recommendations"
+              },
+              {
+                "label": "SCORE-2（2016）",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/26729431/"
+              }
+            ],
+            "items": []
           }
         ]
       }
