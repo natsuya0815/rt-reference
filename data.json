@@ -1,6 +1,6 @@
 {
   "version": "0.5.4",
-  "asof": "2026-12-01",
+  "asof": "2026-12-08",
   "sources": [
     {
       "id": "jastro24",
@@ -1110,6 +1110,127 @@
       "note": "承認効能・用量の確認。MSCC用量は確立していない。",
       "checked": "2026-12-01",
       "reviewDue": "2027-03-01"
+    },
+    {
+      "id": "jlcs26-sst",
+      "region": "日本",
+      "type": "ガイドライン",
+      "title": "日本肺癌学会 肺癌診療ガイドライン2026年版 CQ45・CQ36–44",
+      "year": "2026",
+      "url": "https://www.haigan.gr.jp/publication/guideline/examination/2026/1/2/260102060100.html",
+      "note": "切除可能SSTの集学的治療（推奨1/C）、切除不能III期のCRT・維持療法。",
+      "checked": "2026-12-08",
+      "reviewDue": "2027-03-08"
+    },
+    {
+      "id": "swog9416-sst",
+      "region": "米国",
+      "type": "前向き第II相",
+      "title": "Rusch et al. SWOG 9416/INT 0160 長期成績",
+      "year": "2007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17235046/",
+      "note": "45 Gy＋CDDP/ETP、5年OS 44%、R0例54%。",
+      "checked": "2026-12-08",
+      "reviewDue": "2027-03-08"
+    },
+    {
+      "id": "jcog9806-sst",
+      "region": "日本",
+      "type": "前向き第II相",
+      "title": "Kunitoh et al. JCOG9806",
+      "year": "2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18235125/",
+      "note": "45 Gy/25回 split course＋MVP、5年OS 56%。",
+      "checked": "2026-12-08",
+      "reviewDue": "2027-03-08"
+    },
+    {
+      "id": "jcog9806-7y",
+      "region": "日本",
+      "type": "学会報告",
+      "title": "JCOG9806 7年追跡",
+      "year": "2010",
+      "url": "https://doi.org/10.1200/jco.2010.28.15_suppl.7025",
+      "note": "R0例の5年OS 71%。",
+      "checked": "2026-12-08",
+      "reviewDue": "2027-03-08"
+    },
+    {
+      "id": "cres3t2025",
+      "region": "日本",
+      "type": "単群検証的試験",
+      "title": "CRES³T：S-1＋CDDP＋根治線量RT後手術",
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40120334/",
+      "note": "66 Gy/33回、3年OS 73.2%、3年PFS 53.3%。",
+      "checked": "2026-12-08",
+      "reviewDue": "2027-03-08"
+    },
+    {
+      "id": "cres3t5y2025",
+      "region": "日本",
+      "type": "学会報告",
+      "title": "CRES³T 5年成績 ASCO 2025 abstract 8064",
+      "year": "2025",
+      "url": "https://doi.org/10.1200/JCO.2025.43.16_suppl.8064",
+      "note": "5年OS 66.3%、PFS 48.1%。学会抄録。",
+      "checked": "2026-12-08",
+      "reviewDue": "2027-03-08"
+    },
+    {
+      "id": "eviq1880-sst",
+      "region": "豪州",
+      "type": "臨床プロトコール",
+      "title": "eviQ 1880 v7 Superior sulcus neoadjuvant EBRT CRT",
+      "year": "2023",
+      "url": "https://www.eviq.org.au/radiation-oncology/respiratory/1880-respiratory-nsclc-superior-sulcus-pancoast",
+      "note": "標的・術前線量・OAR、境界切除可能例の再評価。",
+      "checked": "2026-12-08",
+      "reviewDue": "2027-03-08"
+    },
+    {
+      "id": "eviq1871-nsclc",
+      "region": "豪州",
+      "type": "臨床プロトコール",
+      "title": "eviQ 1871 NSCLC definitive EBRT",
+      "year": "2023",
+      "url": "https://www.eviq.org.au/radiation-oncology/respiratory/1871-respiratory-non-small-cell-lung-cancer-defini",
+      "note": "根治照射の参考。",
+      "checked": "2026-12-08",
+      "reviewDue": "2027-03-08"
+    },
+    {
+      "id": "anz-lung2015",
+      "region": "豪州・NZ",
+      "type": "コンセンサス",
+      "title": "FROLIC 局所進行NSCLCの高精度RTコンセンサス",
+      "year": "2016",
+      "url": "https://doi.org/10.1111/1754-9485.12501",
+      "note": "腕神経叢60 Gy、Pancoastでは66 Gyまで許容される場合。",
+      "checked": "2026-12-08",
+      "reviewDue": "2027-03-08"
+    },
+    {
+      "id": "deepocean1807c",
+      "region": "日本",
+      "type": "試験プロトコール",
+      "title": "JCOG1807C DEEP OCEAN",
+      "year": "2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34999817/",
+      "note": "SSTに対するCRT後デュルバルマブの集学的治療を検証。",
+      "checked": "2026-12-08",
+      "reviewDue": "2027-03-08"
+    },
+    {
+      "id": "sst-longterm2023",
+      "region": "欧州",
+      "type": "後方視研究",
+      "title": "Long-Term Outcomes After Chemoradiotherapy and Surgery for Superior Sulcus Tumors",
+      "year": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36969550/",
+      "note": "手術例123例、10年OS 48.1%、DFS 42.6%。",
+      "checked": "2026-12-08",
+      "reviewDue": "2027-03-08"
     }
   ],
   "cancers": [
@@ -1456,7 +1577,10 @@
         "肺 SBRT",
         "肺臓炎",
         "ILD",
-        "IPF"
+        "IPF",
+        "SST",
+        "Pancoast",
+        "肺尖部胸壁浸潤癌"
       ],
       "status": "expanded",
       "summary": "根治CRT、早期SBRT、正常肺の通常分割制約を収録。ILD/IPF合併症例は特別なリスク評価が必要。",
@@ -1465,7 +1589,9 @@
         "SBRT",
         "肺臓炎",
         "V20",
-        "IPF"
+        "IPF",
+        "SST",
+        "術前CRT"
       ],
       "regimens": [
         {
@@ -1495,6 +1621,38 @@
           "certainty": "未評価（原著・適用条件を要確認）",
           "status": "文献情報",
           "reviewDue": "2027-02-12"
+        },
+        {
+          "label": "SST・切除可能：術前CRT（従来）",
+          "dose": "45 Gy / 25 fr",
+          "detail": "CDDP/ETPまたはMVP併用。術前CRT後に外科切除。",
+          "refs": [
+            "jlcs26-sst",
+            "swog9416-sst",
+            "jcog9806-sst"
+          ],
+          "kind": "標準・文献",
+          "note": "T3–4N0–1M0、MDTでR0切除可能性を確認。",
+          "certainty": "ガイドライン推奨1/C",
+          "checked": "2026-12-08",
+          "reviewDue": "2027-03-08",
+          "status": "文献情報"
+        },
+        {
+          "label": "SST・切除可能：術前CRT（CRES³T）",
+          "dose": "66 Gy / 33 fr",
+          "detail": "CDDP＋S-1 3サイクル、根治線量CRT後手術。",
+          "refs": [
+            "cres3t2025",
+            "cres3t5y2025",
+            "jlcs26-sst"
+          ],
+          "kind": "文献・単群検証的試験",
+          "note": "45 Gyとの直接比較なし。外科と術前に合意。",
+          "certainty": "単群試験・5年は学会報告",
+          "checked": "2026-12-08",
+          "reviewDue": "2027-03-08",
+          "status": "文献情報"
         }
       ],
       "oar": [
@@ -1549,11 +1707,39 @@
           "certainty": "未評価（原著・適用条件を要確認）",
           "status": "文献情報",
           "reviewDue": "2027-02-12"
+        },
+        {
+          "title": "SST・集学的治療の5年OS",
+          "value": "SWOG 44%／JCOG 56%／CRES³T 66.3%",
+          "detail": "対象・年代・薬剤が異なる単群試験。CRES³Tの5年はASCO 2025学会報告。",
+          "refs": [
+            "swog9416-sst",
+            "jcog9806-sst",
+            "cres3t5y2025"
+          ],
+          "certainty": "非無作為化試験・学会報告",
+          "checked": "2026-12-08",
+          "reviewDue": "2027-03-08",
+          "status": "文献情報"
+        },
+        {
+          "title": "SST・CRES³T",
+          "value": "3年OS 73.2%／3年PFS 53.3%／5年PFS 48.1%",
+          "detail": "3年は2025原著、5年は学会報告。完全切除率80%。",
+          "refs": [
+            "cres3t2025",
+            "cres3t5y2025"
+          ],
+          "certainty": "単群試験・学会報告",
+          "checked": "2026-12-08",
+          "reviewDue": "2027-03-08",
+          "status": "文献情報"
         }
       ],
       "guidance": [
         "ILD/IPF合併例では「通常の肺DVH制約を満たす」ことだけで適応を判断しない。",
-        "SBRTの中枢型と末梢型ではリスクが異なり、同じOAR制約・分割を適用しない。"
+        "SBRTの中枢型と末梢型ではリスクが異なり、同じOAR制約・分割を適用しない。",
+        "切除可能SSTは術前CRT＋手術。45 Gy/25回とCRES³T 66 Gy/33回の根拠を区別。詳しい臨床解説「肺尖部胸壁浸潤癌（SST）」参照。"
       ],
       "local": "検討履歴：蜂巣肺を伴うIPF合併肺癌に対する無症状時の予防的照射。照射利益と肺障害リスクの慎重な比較が必要。正式な院内プロトコールではない。"
     },
@@ -5438,6 +5624,120 @@
       ],
       "checked": "2026-12-01",
       "reviewDue": "2027-03-01"
+    },
+    {
+      "id": "n056-sst",
+      "cancer": "nsclc",
+      "section": "regimens",
+      "title": "肺尖部胸壁浸潤癌（SST／Pancoast）：術前CRT・根治照射・治療成績",
+      "summary": "切除可能T3–4N0–1M0では術前CRT＋外科切除が標準。45 Gy/25回の歴史的試験に加え、CRES³Tの66 Gy/33回で5年OS 66.3%（学会報告）。切除不能例は根治CRTを検討。",
+      "points": [
+        "日本肺癌学会2026 CQ45：術前CRT＋切除を強く推奨（1/C）。",
+        "SWOG9416・JCOG9806・CRES³Tの5年OSは44%、56%、66.3%。非無作為化の試験間比較であり線量増加の優越性は未証明。",
+        "腕神経叢と脊髄を重視。肺門・縦隔の予防照射は原則省略し、陽性リンパ節は含める。"
+      ],
+      "refs": [
+        "jlcs26-sst",
+        "swog9416-sst",
+        "jcog9806-sst",
+        "jcog9806-7y",
+        "cres3t2025",
+        "cres3t5y2025",
+        "eviq1880-sst",
+        "eviq1871-nsclc",
+        "anz-lung2015",
+        "deepocean1807c",
+        "sst-longterm2023",
+        "pacific5y2022"
+      ],
+      "kind": "ガイドライン＋前向き試験＋臨床プロトコール",
+      "month": "2026-12",
+      "keywords": [
+        "SST",
+        "Superior Sulcus Tumor",
+        "Pancoast",
+        "パンコースト",
+        "肺尖部胸壁浸潤癌",
+        "CRES3T",
+        "CRES³T",
+        "SWOG9416",
+        "JCOG9806",
+        "腕神経叢",
+        "術前CRT",
+        "66Gy"
+      ],
+      "caution": "66 Gy術前CRTは単群試験に基づく選択肢。45 Gyとの直接比較なし。術前線量と手術時期は呼吸器外科と治療開始前に合意する。OARは原典の輪郭・分割条件を確認。",
+      "strength": "ガイドライン推奨1/C；66 Gyは単群試験；5年成績は学会報告",
+      "details": [
+        {
+          "heading": "病態・病期・切除可能性",
+          "paragraphs": [
+            "SSTは肺尖部から胸郭入口部へ進展するNSCLCで、肺癌の少数を占める。第1肋骨を含む胸壁、腕神経叢、鎖骨下血管、交感神経幹、椎体・椎間孔への浸潤を評価する。肩・上肢痛、手指筋力低下、Horner症候群を伴う場合がある。",
+            "胸壁浸潤はT3、椎体や大血管等への浸潤はT4に該当し得る。T4だけで手術不能とはしない。PET/CT、胸郭入口部MRI、脳MRI（III期）、必要に応じEBUS等で病期・切除範囲を評価。血管外科・脊椎外科を含むMDTでR0切除可能性を判断する。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "治療方針・処方線量",
+          "paragraphs": [
+            "切除可能T3–4N0–1M0：術前同時CRT後手術。日本肺癌学会2026 CQ45の推奨1、根拠C。従来45 Gy/25回（SWOG9416、JCOG9806）、eviQでは44–46 Gy/22–23回も選択肢。CRES³Tでは66 Gy/33回＋CDDP/S-1 3サイクルを検証した。",
+            "切除境界例では治療開始前に方針を共有し、eviQでは約40 Gy時点で再病期評価して手術移行か60 Gyまでの継続を判断。従来の術前RTでは再評価後4–6週で手術を計画する例がある。66 Gy法の手術時期は試験プロトコール・外科判断に従う。",
+            "切除不能局所進行例：根治同時CRT 60 Gy/30回が基本。化学療法非適応なら根治RT単独（通常分割で少なくとも60 Gyを目安、全身状態で調整）。遠隔転移例は全身治療中心、症状に応じ局所RT。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "主要試験の治療成績",
+          "paragraphs": [
+            "SWOG9416（2007）：45 Gy/25回＋CDDP/ETP 2コース。完全切除率は約75–76%、5年OS 44%、R0例54%。",
+            "JCOG9806（2008）：45 Gy/25回（途中1週休止）＋MMC/VDS/CDDP（MVP）2コース。完全切除率68%、3年OS 61%、5年OS 56%。2010年追跡抄録ではR0例5年OS 71%。",
+            "CRES³T（2025原著）：3D-CRT 66 Gy/33回＋CDDP/S-1 3サイクル。完全切除率80%、3年OS 73.2%、3年PFS 53.3%。ASCO 2025の追跡抄録では5年OS 66.3%（95%CI 52.8–76.8）、5年PFS 48.1%（35.0–60.0）。CRT中Grade 3以上の血液毒性41%、非血液毒性23%、治療関連死亡2例（約3%）。",
+            "完全切除率は試験全体の対象を分母とした報告値。治療年代、患者選択、併用薬、後治療が異なるため、45 Gyに対する66 Gyの優越性は証明されていない。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "標的体積・治療計画",
+          "paragraphs": [
+            "造影CTとMRI/PETを参照し、胸壁・神経孔など実際の浸潤範囲をGTVに含める。eviQの参考：4DCTではIGTVに原発5–8 mm、リンパ節3–5 mmを加えてICTV/ITVとし、PTVはIGRT精度に応じ5–10 mm。解剖学的境界・実測移動・施設精度で調整。",
+            "現代のinvolved-fieldでは原発と陽性LNを対象にし、肺門・縦隔の予防照射は行わない。JCOG9806では同側鎖骨上領域を含めた点に注意。肩・腕の固定再現性、4DCT、毎回IGRTを重視する。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "OAR：通常分割の計画目標",
+          "paragraphs": [
+            "eviQ 1880/1871の参考値（SST術前〜根治線量への継続時も参照）：両肺−GTV（4DCTではiGTV）Mean ≤20 Gy、V20 ≤30%、V5 ≤60%（V20優先）。脊髄は同プロトコールで骨性脊柱管を輪郭とし最大線量 <50 Gy。",
+            "腕神経叢は通常分割で最大60 Gyを目標とし、Pancoastでは66 Gyまでが許容候補（FROLIC）。eviQの上限は最大66 Gy EQD2であり、任意分割の物理線量66 Gyと同義ではない。直接浸潤時は局所制御と不可逆的神経障害のリスクをMDTで検討。",
+            "食道：eviQ 1880ではMean ≤28 Gy、V60 ≤17%。心臓：Mean ≤20 Gy、V50 ≤25%。いずれもCRES³T固有の試験制約ではない。ILD/IPF合併時はDVH目標を満たしても安全を保証しない。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "切除不能例の維持療法・予後",
+          "paragraphs": [
+            "切除不能III期NSCLCではCRT後非増悪例にデュルバルマブ地固め、EGFR exon19欠失/L858R陽性例では適応に応じオシメルチニブ維持を検討する。SST固有の前向き成績ではなく、一般III期からの外挿。",
+            "PACIFICのOS中央値は47.5対29.1か月、5年OS 42.9%対33.4%、5年PFS 33.1%対19.0%（デュルバルマブ対プラセボ、CRT後非増悪例）。JCOG1807C（DEEP OCEAN）はSSTのCRT後デュルバルマブを検証する試験であり、手術前後併用を標準として扱わない。",
+            "R0切除、主要病理学的奏効、N病期、遠隔転移が予後に関連。2023年の集学的治療後手術123例の後方視研究では10年OS 48.1%、DFS 42.6%。手術選択例の推定値であり、非手術例を含む一般予後ではない。"
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "有害事象・経過観察",
+          "paragraphs": [
+            "急性期は骨髄抑制、食道炎、皮膚炎、倦怠感、亜急性期は肺臓炎、晩期は腕神経叢障害、脊髄障害、肋骨骨折、肺線維化等に注意。手術後の創傷・感染・呼吸器合併症も外科と共有する。",
+            "治療前の上肢痛、筋力・知覚障害を記録し、治療後の症状増悪では再発・神経浸潤と放射線障害を鑑別する。"
+          ],
+          "bullets": []
+        }
+      ],
+      "related": [
+        "n012",
+        "n013",
+        "n014"
+      ],
+      "checked": "2026-12-08",
+      "reviewDue": "2027-03-08"
     }
   ]
 }
