@@ -1,6 +1,6 @@
 {
   "version": "0.5.2",
-  "asof": "2026-11-16",
+  "asof": "2026-12-08",
   "pathways": [
     {
       "id": "p001",
@@ -972,6 +972,72 @@
           "note": "出典と適用条件を併記。臨床利用前に原典を確認。"
         }
       ]
+    },
+    {
+      "cancer": "nsclc",
+      "stage": "SST cT3–4N0–1M0",
+      "risk": "切除可能・MDTでR0評価",
+      "intent": "術前",
+      "target": "原発・胸壁等の浸潤範囲と陽性LN。肺門・縦隔予防照射なし。MRI/PET・4DCT・IGRTを活用。",
+      "adverse": "骨髄抑制、食道炎、皮膚炎、肺臓炎、腕神経叢障害、術後合併症。",
+      "care": "治療前の神経症状を記録。腕神経叢・脊髄を評価し、手術可能性・時期を外科と合意。",
+      "checked": "2026-12-08",
+      "reviewDue": "2027-03-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "action": "新規登録",
+          "note": "日本肺癌学会2026 CQ45・試験報告・eviQを確認。"
+        }
+      ],
+      "id": "p-sst-45",
+      "title": "SST：術前CRT＋外科切除（従来）",
+      "dose": "45 Gy / 25回",
+      "fx": 25,
+      "systemic": "CDDP＋ETP 2コース（SWOG）またはMVP 2コース（JCOG9806、split course）。",
+      "outcome": "5年OS SWOG 44%、JCOG 56%；R0例54%、71%（JCOG追跡抄録）。",
+      "refs": [
+        "jlcs26-sst",
+        "swog9416-sst",
+        "jcog9806-sst",
+        "jcog9806-7y",
+        "eviq1880-sst"
+      ],
+      "certainty": "ガイドライン推奨1/C",
+      "kind": "ガイドライン/原著",
+      "context": "eviQでは44–46 Gy/22–23回も選択肢。境界切除可能なら約40 Gyで再評価し手術か60 Gyまで継続。"
+    },
+    {
+      "cancer": "nsclc",
+      "stage": "SST cT3–4N0–1M0",
+      "risk": "切除可能・MDTでR0評価",
+      "intent": "術前",
+      "target": "原発・胸壁等の浸潤範囲と陽性LN。肺門・縦隔予防照射なし。MRI/PET・4DCT・IGRTを活用。",
+      "adverse": "骨髄抑制、食道炎、皮膚炎、肺臓炎、腕神経叢障害、術後合併症。",
+      "care": "治療前の神経症状を記録。腕神経叢・脊髄を評価し、手術可能性・時期を外科と合意。",
+      "checked": "2026-12-08",
+      "reviewDue": "2027-03-08",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "action": "新規登録",
+          "note": "日本肺癌学会2026 CQ45・試験報告・eviQを確認。"
+        }
+      ],
+      "id": "p-sst-cres3t",
+      "title": "SST：根治線量の術前CRT（CRES³T）",
+      "dose": "66 Gy / 33回",
+      "fx": 33,
+      "systemic": "CDDP＋S-1 3サイクル（試験レジメン）。",
+      "outcome": "R0 80%、3年OS 73.2%、5年OS 66.3%（学会抄録）、5年PFS 48.1%。治療関連死亡2例（約3%）。",
+      "refs": [
+        "jlcs26-sst",
+        "cres3t2025",
+        "cres3t5y2025"
+      ],
+      "certainty": "単群試験・5年は学会報告",
+      "kind": "前向き単群試験",
+      "context": "試験では3D-CRT。45 Gyに対する優越性未証明。術前に外科と合意。"
     }
   ],
   "oar": [
